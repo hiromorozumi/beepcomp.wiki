@@ -5,6 +5,6 @@ Welcome to the beepcomp wiki!
 *[BeepComp Homepage](http://hiromorozumi.com/beepcomp)
 
 *[BeepComp Project page at SourceForge](http://beepcomp.sourceforge.net)
-   (This is where the latest installer and source code are)
+ (For latest installers and source code)
 
 
